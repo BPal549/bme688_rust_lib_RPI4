@@ -1,0 +1,17 @@
+[build]
+
+# Pi 0/1
+#[target.arm-unknown-linux-gnueabihf]
+#linker = "arm-linux-gnueabihf-gcc"
+
+# Pi 2/3/4 old, didnt work, 32bit?
+#[target.armv7-unknown-linux-gnueabihf]
+#linker = "arm-linux-gnueabihf-gcc"
+
+#copied from gemini
+[target.aarch64-unknown-linux-gnu]
+linker = "aarch64-linux-gnu-gcc"
+
+# (Optional) Set default target for cargo build
+# target = "armv7-unknown-linux-gnueabihf"
+# rustflags = ["-C", "linker=arm-none-linux-gnueabihf-gcc"]
